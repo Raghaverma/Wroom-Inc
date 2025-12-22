@@ -20,7 +20,8 @@ export function Footer() {
           </Link>
         </div>
 
-        <div className="text-[10px] uppercase tracking-widest text-muted-foreground/50">
+        {/* <CHANGE> Increased contrast from text-muted-foreground/50 to text-muted-foreground/70 for better accessibility */}
+        <div className="text-[10px] uppercase tracking-widest text-muted-foreground/70">
           &copy; {new Date().getFullYear()} Wroom Inc. Precision Earthworks. All Rights Reserved.
         </div>
       </div>
