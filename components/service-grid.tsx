@@ -42,9 +42,9 @@ export function ServiceGrid() {
             style={{ backgroundImage: `url('${service.image}')` }}
           />
           <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-500" />
-          <div className="absolute bottom-0 p-8 w-full backdrop-blur-sm bg-background/20">
-            <h3 className="text-2xl mb-2 font-serif">{service.title}</h3>
-            <p className="text-sm text-gray-300 opacity-0 group-hover:opacity-100 transition-opacity duration-500 leading-relaxed">
+          <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 w-full backdrop-blur-sm bg-background/20">
+            <h3 className="text-xl md:text-2xl font-serif mb-2">{service.title}</h3>
+            <p className="text-sm text-gray-300 leading-relaxed line-clamp-2">
               {service.description}
             </p>
           </div>
